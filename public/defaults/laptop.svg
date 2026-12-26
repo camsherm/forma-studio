@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1146" height="746" viewBox="0 0 1146 746">
+<defs><linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#0a2635"/><stop offset=".33" stop-color="#276076"/><stop offset=".51" stop-color="#7abda4"/><stop offset=".63" stop-color="#fff8b5"/></linearGradient>
+ <radialGradient id="bloom"><stop stop-color="#fffcd4" stop-opacity=".9"/><stop offset="1" stop-color="#fff7d0" stop-opacity="0"/></radialGradient></defs>
+ <rect width="100%" height="100%" fill="url(#dusk)"/>
+ <circle cx="710.52" cy="400.60200000000003" r="290.94" fill="url(#bloom)"/>
+ <circle cx="710.52" cy="400.60200000000003" r="83.552" fill="#fff9d9"/>
+<circle cx="6" cy="47" r="0.54" opacity=".55" fill="#fff6ef"/>
+<circle cx="565" cy="0" r="0.81" opacity=".55" fill="#fff6ef"/>
+<circle cx="1140" cy="36" r="1.07" opacity=".55" fill="#fff6ef"/>
+<circle cx="589" cy="133" r="1.34" opacity=".55" fill="#fff6ef"/>
+<circle cx="6" cy="240" r="0.27" opacity=".55" fill="#fff6ef"/>
+<circle cx="549" cy="296" r="0.54" opacity=".55" fill="#fff6ef"/>
+<circle cx="1140" cy="272" r="0.81" opacity=".55" fill="#fff6ef"/>
+<circle cx="605" cy="181" r="1.07" opacity=".55" fill="#fff6ef"/>
+<circle cx="7" cy="72" r="1.34" opacity=".55" fill="#fff6ef"/>
+<circle cx="533" cy="5" r="0.27" opacity=".55" fill="#fff6ef"/>
+<circle cx="1139" cy="18" r="0.54" opacity=".55" fill="#fff6ef"/>
+<circle cx="621" cy="102" r="0.81" opacity=".55" fill="#fff6ef"/>
+<circle cx="8" cy="212" r="1.07" opacity=".55" fill="#fff6ef"/>
+<circle cx="517" cy="288" r="1.34" opacity=".55" fill="#fff6ef"/>
+<circle cx="1137" cy="288" r="0.27" opacity=".55" fill="#fff6ef"/>
+<circle cx="637" cy="211" r="0.54" opacity=".55" fill="#fff6ef"/>
+<circle cx="10" cy="101" r="0.81" opacity=".55" fill="#fff6ef"/>
+<circle cx="501" cy="17" r="1.07" opacity=".55" fill="#fff6ef"/>
+<circle cx="1135" cy="6" r="1.34" opacity=".55" fill="#fff6ef"/>
+<circle cx="653" cy="73" r="0.27" opacity=".55" fill="#fff6ef"/>
+<circle cx="12" cy="182" r="0.54" opacity=".55" fill="#fff6ef"/>
+<circle cx="485" cy="273" r="0.81" opacity=".55" fill="#fff6ef"/>
+<circle cx="1133" cy="296" r="1.07" opacity=".55" fill="#fff6ef"/>
+<circle cx="669" cy="238" r="1.34" opacity=".55" fill="#fff6ef"/>
+<circle cx="15" cy="132" r="0.27" opacity=".55" fill="#fff6ef"/>
+<circle cx="469" cy="35" r="0.54" opacity=".55" fill="#fff6ef"/>
+<circle cx="1130" cy="0" r="0.81" opacity=".55" fill="#fff6ef"/>
+<circle cx="685" cy="48" r="1.07" opacity=".55" fill="#fff6ef"/>
+<circle cx="18" cy="151" r="1.34" opacity=".55" fill="#fff6ef"/>
+<circle cx="453" cy="253" r="0.27" opacity=".55" fill="#fff6ef"/>
+<circle cx="1127" cy="298" r="0.54" opacity=".55" fill="#fff6ef"/>
+<circle cx="701" cy="262" r="0.81" opacity=".55" fill="#fff6ef"/>
+<circle cx="21" cy="164" r="1.07" opacity=".55" fill="#fff6ef"/>
+<circle cx="438" cy="57" r="1.34" opacity=".55" fill="#fff6ef"/>
+<circle cx="1123" cy="2" r="0.27" opacity=".55" fill="#fff6ef"/>
+<circle cx="716" cy="27" r="0.54" opacity=".55" fill="#fff6ef"/>
+<circle cx="25" cy="119" r="0.81" opacity=".55" fill="#fff6ef"/>
+<circle cx="422" cy="228" r="1.07" opacity=".55" fill="#fff6ef"/>
+<circle cx="1119" cy="293" r="1.34" opacity=".55" fill="#fff6ef"/>
+<circle cx="732" cy="280" r="0.27" opacity=".55" fill="#fff6ef"/>
+<circle cx="30" cy="195" r="0.54" opacity=".55" fill="#fff6ef"/>
+<circle cx="407" cy="85" r="0.81" opacity=".55" fill="#fff6ef"/>
+<circle cx="1114" cy="10" r="1.07" opacity=".55" fill="#fff6ef"/>
+<circle cx="747" cy="11" r="1.34" opacity=".55" fill="#fff6ef"/>
+<circle cx="34" cy="89" r="0.27" opacity=".55" fill="#fff6ef"/>
+<circle cx="391" cy="199" r="0.54" opacity=".55" fill="#fff6ef"/>
+<circle cx="1109" cy="282" r="0.81" opacity=".55" fill="#fff6ef"/>
+<g transform="scale(1.146 0.746)">
+<path fill="#467881" d="M0 550 Q95 469 221 532 T452 590 T677 575 T1000 462 V1000H0Z"/>
+<path fill="#27576b" d="M0 698 Q152 611 289 639 T592 618 T1000 577 V1000H0Z"/>
+<path fill="#193853" d="M0 586 Q195 617 325 691 T662 736 T1000 690 V1000H0Z"/>
+<path fill="#101b32" d="M0 817 C225 849 533 825 778 698 Q897 632 1000 646 V1000H0Z"/>
+</g>
+<g fill="#fff8ee" font-family="sans-serif" text-anchor="middle">
+  <text x="326.60999999999996" y="133.534" font-size="18.650000000000002" letter-spacing="5.222">COASTAL FORECAST</text>
+  <text x="326.60999999999996" y="255.878" font-weight="300" font-size="129.058" letter-spacing="-5.968">Tide</text>
+ </g>
+</svg>

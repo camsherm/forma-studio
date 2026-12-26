@@ -1,0 +1,396 @@
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.duo-controller {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--studio-dock-bottom) + 70px);
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(448px, calc(100% - 32px));
+  height: 50px;
+  padding: 5px 8px;
+  border: 1px solid var(--forma-line);
+  border-radius: 15px;
+  background: var(--forma-surface-glass);
+  box-shadow: 0 4px 20px #00000020;
+  z-index: 22;
+  backdrop-filter: blur(24px);
+}
+.duo-controller-poses {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+}
+.duo-controller-poses > button,
+.duo-controller-reset {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 38px;
+  padding: 0;
+  border-radius: 9px;
+  color: var(--forma-muted);
+  flex: none;
+}
+.duo-controller-poses > button:hover,
+.duo-controller-reset:hover {
+  background: var(--forma-control);
+  color: var(--forma-ink);
+}
+.duo-controller-poses > button[aria-pressed='true'] {
+  background: var(--forma-active);
+  color: var(--forma-on-active);
+}
+.duo-controller-scrub {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 0;
+}
+.duo-controller-scrub input {
+  min-width: 28px;
+  margin: 0;
+  flex: 1;
+}
+.duo-controller-scrub output {
+  width: 34px;
+  flex: none;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  color: var(--forma-ink);
+  text-align: right;
+}
+.fold-pose-fallback {
+  display: none;
+}
+.lighting-presets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin: 15px 0;
+}
+.lighting-presets > button {
+  min-width: 0;
+  padding: 10px 5px 8px;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  background: var(--forma-control);
+  color: var(--forma-muted);
+  font-size: 11px;
+}
+.lighting-presets > button[aria-pressed='true'] {
+  border-color: var(--forma-ink);
+  color: var(--forma-ink);
+  background: var(--forma-raised);
+}
+.lighting-sample {
+  display: block;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 24%, #f1f1ef, #737477 48%, #252629 78%);
+  box-shadow: 0 4px 9px #0004;
+}
+.lighting-sample.softbox {
+  background: radial-gradient(circle at 42% 28%, #fbfbf7, #a3a4a4 57%, #5c5f63 92%);
+}
+.lighting-sample.rim {
+  background: radial-gradient(
+    circle at 34% 40%,
+    #3a3c40 30%,
+    #5c5e63 65%,
+    #d7d8d8 80%,
+    #8a8c91 89%
+  );
+}
+.lighting-section summary > span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.lighting-section summary small {
+  font-size: 10px;
+  color: var(--forma-faint);
+}
+.lighting-section .reset-lighting {
+  margin: 10px 0 5px;
+  min-height: 32px;
+  font-size: 11px;
+}
+.export-modal {
+  width: min(740px, 100%);
+}
+.export-settings-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 26px;
+  align-items: start;
+  margin-top: 24px;
+}
+.export-compose,
+.export-settings {
+  min-width: 0;
+}
+.export-backgrounds {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  margin-top: 16px;
+}
+.export-backgrounds > button {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  padding: 8px 2px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 10px;
+  color: var(--forma-muted);
+}
+.export-backgrounds > button[aria-pressed='true'] {
+  border-color: var(--forma-muted);
+  background: var(--forma-control);
+  color: var(--forma-ink);
+}
+.export-background-swatch {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--forma-line);
+  background: #202020;
+}
+.export-background-swatch.light {
+  background: #f4f2ee;
+}
+.export-background-swatch.dark {
+  background: #111;
+}
+.export-background-swatch.transparent {
+  background-color: #5e5e5e;
+  background-image: conic-gradient(#888 25%, transparent 0 50%, #888 0 75%, transparent 0);
+  background-size: 8px 8px;
+}
+.export-shadow-row {
+  margin: 18px 0 0;
+  border-top: 1px solid var(--forma-line);
+  padding-top: 16px;
+  align-items: center;
+}
+.export-shadow-row strong {
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--forma-ink);
+}
+.export-shadow-row small {
+  display: block;
+  margin-top: 5px;
+  line-height: 1.5;
+  font-size: 10px;
+  color: var(--forma-faint);
+}
+.export-source-note {
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--forma-faint);
+  margin: 12px 0 0;
+}
+.export-settings .export-type {
+  margin-bottom: 20px;
+}
+.export-settings .export-options {
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.export-settings .export-info {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+.export-compose .export-preview-frame {
+  width: min(100%, calc(250px * var(--export-aspect, 1.6)));
+}
+@media (min-height: 501px) {
+  .workspace.has-duo {
+    --studio-stage-bottom: 190px;
+    --studio-inspector-bottom: 178px;
+  }
+  .workspace.has-duo .reset-composition {
+    display: none;
+  }
+  .fold-control .direction-label {
+    margin-top: 3px;
+  }
+}
+@media (max-width: 999px) {
+  .workspace {
+    --studio-sheet-max: min(
+      50%,
+      max(
+        120px,
+        calc(100% - var(--studio-stage-top) - var(--studio-inspector-bottom) - 12px - 100px)
+      )
+    );
+  }
+}
+@media (max-width: 740px) {
+  .duo-controller {
+    width: calc(100% - 24px);
+    max-width: 350px;
+    bottom: calc(var(--studio-dock-bottom) + 73px);
+    gap: 8px;
+    padding: 4px 5px;
+  }
+  .duo-controller-poses > button,
+  .duo-controller-reset {
+    width: 38px;
+    height: 40px;
+  }
+  .duo-controller-scrub {
+    gap: 6px;
+  }
+  .export-settings-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    margin-top: 20px;
+  }
+  .export-compose .export-preview-frame {
+    width: min(100%, calc(180px * var(--export-aspect, 1.6)));
+  }
+  .export-backgrounds {
+    margin-top: 12px;
+  }
+  .export-shadow-row {
+    margin-top: 12px;
+    padding-top: 12px;
+  }
+  .export-settings .export-type {
+    margin-bottom: 18px;
+  }
+}
+@media (max-height: 500px) {
+  .duo-controller {
+    display: none;
+  }
+  .fold-pose-fallback {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .duo-controller,
+  .lighting-presets > button,
+  .export-backgrounds > button {
+    transition: none;
+  }
+}
+
+@media (max-width: 740px) and (min-height: 501px) and (max-height: 650px) {
+  .workspace.has-duo.panel-open {
+    --studio-inspector-bottom: 112px;
+    --studio-stage-bottom: 125px;
+  }
+  .workspace.has-duo.panel-open .duo-controller {
+    display: none;
+  }
+  .workspace.has-duo.panel-open .fold-pose-fallback {
+    display: block;
+  }
+}
+
+/* The workspace is the backdrop; proportional render bounds stay invisible. */
+.scene-frame {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.scene-frame > canvas {
+  border-radius: 0;
+}
+.scene-loading,
+.scene-error {
+  background: transparent;
+  color: var(--studio-backdrop-content, var(--forma-muted));
+}
+.scene-error strong {
+  color: inherit;
+}
+.scene-frame > canvas:focus-visible {
+  outline-color: var(--studio-backdrop-content, var(--forma-ink));
+}
+.workspace .model-caption,
+.workspace .model-caption > span {
+  color: var(--studio-backdrop-caption, var(--forma-faint));
+}
+.workspace .canvas-hint {
+  color: var(--studio-backdrop-hint, var(--forma-faint));
+}
+.export-result > img,
+.export-result > video {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* A photograph has a fixed crop. Show the exact output rectangle on the neutral desk. */
+.scene-frame[data-photo='true'] {
+  box-shadow:
+    0 0 0 1px #ffffff12,
+    0 10px 40px #0002;
+}
+.environment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 8px;
+}
+.environment-grid button {
+  min-width: 0;
+  display: grid;
+  justify-items: stretch;
+  gap: 6px;
+  padding: 0;
+  font-weight: 500;
+  line-height: 1.2;
+  font-size: 10px;
+  letter-spacing: -0.02em;
+  color: var(--forma-muted);
+  background: none;
+  border: none;
+}
+.environment-grid button img,
+.environment-off {
+  display: block;
+  width: 100%;
+  height: 43px;
+  border-radius: 9px;
+  object-fit: cover;
+  box-shadow: inset 0 0 0 1px var(--forma-line);
+}
+.environment-off {
+  background:
+    linear-gradient(to bottom right, transparent 49%, var(--forma-faint) 50%, transparent 52%),
+    var(--forma-surface);
+}
+.environment-grid button[aria-pressed='true'],
+.environment-grid button:hover {
+  color: var(--forma-ink);
+}
+.environment-grid button[aria-pressed='true'] :is(img, span) {
+  outline: 1.5px solid var(--forma-ink);
+  outline-offset: 2px;
+}

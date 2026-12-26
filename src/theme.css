@@ -1,0 +1,24 @@
+/* One palette for the showcase, studio, dialogs and loading states. */
+:root {
+  --forma-bg: #111111;
+  --forma-surface: #191919;
+  --forma-raised: #222222;
+  --forma-ink: #f4f2ee;
+  --forma-muted: #a3a39f;
+  --forma-faint: #969692;
+  --forma-line: #ffffff18;
+  --forma-control: #2b2b2a;
+  --forma-active: #f4f2ee;
+  --forma-on-active: #171717;
+  --forma-active-hover: #ffffff;
+  --forma-surface-glass: #191919f7;
+  --forma-bg-overlay: #111111ee;
+  --forma-focus: #f4f2ee70;
+  color-scheme: dark;
+}
+html,
+body {
+  margin: 0;
+  background: var(--forma-bg);
+  color: var(--forma-ink);
+}

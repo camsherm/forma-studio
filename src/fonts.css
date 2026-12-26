@@ -1,0 +1,28 @@
+@font-face {
+  font-family: 'Forma Display';
+  src: url('/fonts/Newsreader-Latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Forma Display';
+  src: url('/fonts/Newsreader-Italic-Latin.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Forma Sans';
+  src: url('/fonts/Geist-Latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Forma Mono';
+  src: url('/fonts/GeistMono-Latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}

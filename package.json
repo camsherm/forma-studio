@@ -1,0 +1,31 @@
+{
+  "name": "forma-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "node scripts/notices.mjs --check && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node scripts/test.mjs",
+    "notices": "node scripts/notices.mjs",
+    "demos": "node scripts/demo-art.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "mp4-muxer": "^5.2.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.180.0",
+    "esbuild": "^0.28.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8"
+  },
+  "license": "MIT",
+  "description": "Design 3D device mockups and multi-scene product films in your browser with React, Three.js and WebCodecs."
+}

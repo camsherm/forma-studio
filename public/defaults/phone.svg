@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1206" height="2622" viewBox="0 0 1206 2622">
+<defs><linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#272254"/><stop offset=".33" stop-color="#735498"/><stop offset=".51" stop-color="#ff8973"/><stop offset=".63" stop-color="#ffd092"/></linearGradient>
+ <radialGradient id="bloom"><stop stop-color="#fffcd4" stop-opacity=".9"/><stop offset="1" stop-color="#fff7d0" stop-opacity="0"/></radialGradient></defs>
+ <rect width="100%" height="100%" fill="url(#dusk)"/>
+ <circle cx="747.72" cy="1408.0140000000001" r="470.34000000000003" fill="url(#bloom)"/>
+ <circle cx="747.72" cy="1408.0140000000001" r="135.072" fill="#fff9d9"/>
+<circle cx="6" cy="164" r="0.87" opacity=".55" fill="#fff6ef"/>
+<circle cx="595" cy="1" r="1.30" opacity=".55" fill="#fff6ef"/>
+<circle cx="1200" cy="125" r="1.74" opacity=".55" fill="#fff6ef"/>
+<circle cx="620" cy="468" r="2.17" opacity=".55" fill="#fff6ef"/>
+<circle cx="6" cy="842" r="0.43" opacity=".55" fill="#fff6ef"/>
+<circle cx="578" cy="1042" r="0.87" opacity=".55" fill="#fff6ef"/>
+<circle cx="1199" cy="958" r="1.30" opacity=".55" fill="#fff6ef"/>
+<circle cx="637" cy="636" r="1.74" opacity=".55" fill="#fff6ef"/>
+<circle cx="7" cy="253" r="2.17" opacity=".55" fill="#fff6ef"/>
+<circle cx="561" cy="19" r="0.43" opacity=".55" fill="#fff6ef"/>
+<circle cx="1198" cy="62" r="0.87" opacity=".55" fill="#fff6ef"/>
+<circle cx="654" cy="359" r="1.30" opacity=".55" fill="#fff6ef"/>
+<circle cx="9" cy="747" r="1.74" opacity=".55" fill="#fff6ef"/>
+<circle cx="544" cy="1013" r="2.17" opacity=".55" fill="#fff6ef"/>
+<circle cx="1197" cy="1011" r="0.43" opacity=".55" fill="#fff6ef"/>
+<circle cx="671" cy="742" r="0.87" opacity=".55" fill="#fff6ef"/>
+<circle cx="10" cy="354" r="1.30" opacity=".55" fill="#fff6ef"/>
+<circle cx="527" cy="60" r="1.74" opacity=".55" fill="#fff6ef"/>
+<circle cx="1195" cy="20" r="2.17" opacity=".55" fill="#fff6ef"/>
+<circle cx="687" cy="257" r="0.43" opacity=".55" fill="#fff6ef"/>
+<circle cx="13" cy="641" r="0.87" opacity=".55" fill="#fff6ef"/>
+<circle cx="510" cy="961" r="1.30" opacity=".55" fill="#fff6ef"/>
+<circle cx="1192" cy="1041" r="1.74" opacity=".55" fill="#fff6ef"/>
+<circle cx="704" cy="838" r="2.17" opacity=".55" fill="#fff6ef"/>
+<circle cx="15" cy="463" r="0.43" opacity=".55" fill="#fff6ef"/>
+<circle cx="494" cy="122" r="0.87" opacity=".55" fill="#fff6ef"/>
+<circle cx="1189" cy="1" r="1.30" opacity=".55" fill="#fff6ef"/>
+<circle cx="721" cy="168" r="1.74" opacity=".55" fill="#fff6ef"/>
+<circle cx="19" cy="530" r="2.17" opacity=".55" fill="#fff6ef"/>
+<circle cx="477" cy="889" r="0.43" opacity=".55" fill="#fff6ef"/>
+<circle cx="1186" cy="1048" r="0.87" opacity=".55" fill="#fff6ef"/>
+<circle cx="737" cy="920" r="1.30" opacity=".55" fill="#fff6ef"/>
+<circle cx="22" cy="575" r="1.74" opacity=".55" fill="#fff6ef"/>
+<circle cx="460" cy="202" r="2.17" opacity=".55" fill="#fff6ef"/>
+<circle cx="1182" cy="6" r="0.43" opacity=".55" fill="#fff6ef"/>
+<circle cx="754" cy="94" r="0.87" opacity=".55" fill="#fff6ef"/>
+<circle cx="26" cy="418" r="1.30" opacity=".55" fill="#fff6ef"/>
+<circle cx="444" cy="801" r="1.74" opacity=".55" fill="#fff6ef"/>
+<circle cx="1177" cy="1032" r="2.17" opacity=".55" fill="#fff6ef"/>
+<circle cx="770" cy="984" r="0.43" opacity=".55" fill="#fff6ef"/>
+<circle cx="31" cy="685" r="0.87" opacity=".55" fill="#fff6ef"/>
+<circle cx="428" cy="297" r="1.30" opacity=".55" fill="#fff6ef"/>
+<circle cx="1172" cy="34" r="1.74" opacity=".55" fill="#fff6ef"/>
+<circle cx="786" cy="40" r="2.17" opacity=".55" fill="#fff6ef"/>
+<circle cx="36" cy="312" r="0.43" opacity=".55" fill="#fff6ef"/>
+<circle cx="412" cy="700" r="0.87" opacity=".55" fill="#fff6ef"/>
+<circle cx="1167" cy="992" r="1.30" opacity=".55" fill="#fff6ef"/>
+<g transform="scale(1.206 2.622)">
+<path fill="#a65273" d="M0 550 Q95 469 221 532 T452 590 T677 575 T1000 462 V1000H0Z"/>
+<path fill="#673560" d="M0 698 Q152 611 289 639 T592 618 T1000 577 V1000H0Z"/>
+<path fill="#342253" d="M0 586 Q195 617 325 691 T662 736 T1000 690 V1000H0Z"/>
+<path fill="#171832" d="M0 817 C225 849 533 825 778 698 Q897 632 1000 646 V1000H0Z"/>
+</g>
+<g fill="#fff8ee" font-family="sans-serif" text-anchor="middle">
+  <text x="603" y="469.33799999999997" font-size="30.150000000000002" letter-spacing="8.442">DUSK    /    01</text>
+  <text x="603" y="689.778" font-weight="300" font-size="208.63799999999998" letter-spacing="-9.648">19:42</text>
+ </g>
+</svg>

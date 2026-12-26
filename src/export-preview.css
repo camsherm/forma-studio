@@ -1,0 +1,103 @@
+.export-preview {
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  color: #aaa9a2;
+}
+.export-preview-frame {
+  position: relative;
+  width: min(100%, calc(310px * var(--export-aspect, 1.6)));
+  margin-inline: auto;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  isolation: isolate;
+}
+.export-preview[data-background='light'] .export-preview-frame {
+  background: #f4f2ee;
+}
+.export-preview[data-background='dark'] .export-preview-frame {
+  background: #111;
+}
+.export-preview[data-background='transparent'] .export-preview-frame {
+  background: transparent;
+}
+.export-preview canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+.export-preview[data-state='ready'] canvas {
+  opacity: 1;
+}
+.export-preview figcaption {
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  padding-top: 8px;
+  color: #aaa9a2;
+}
+.export-preview-status {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 24px;
+  background: transparent;
+  color: #d7d5ce;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+.export-preview-spinner {
+  width: 13px;
+  height: 13px;
+  border: 1.5px solid #f4f2ee35;
+  border-top-color: #f4f2ee;
+  border-radius: 50%;
+  animation: export-preview-spin 0.8s linear infinite;
+  flex-shrink: 0;
+}
+.export-preview-error {
+  flex-direction: column;
+  gap: 12px;
+}
+.export-preview-error button {
+  font: inherit;
+  line-height: 1;
+  padding: 9px 14px;
+  border: 1px solid #f4f2ee38;
+  border-radius: 8px;
+  background: #f4f2ee0a;
+  color: #f4f2ee;
+  cursor: pointer;
+}
+.export-preview-error button:hover {
+  background: #f4f2ee14;
+}
+.export-preview-error button:focus-visible {
+  outline: 2px solid #f4f2ee;
+  outline-offset: 3px;
+}
+@keyframes export-preview-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .export-preview canvas {
+    transition: none;
+  }
+  .export-preview-spinner {
+    animation: none;
+  }
+}
